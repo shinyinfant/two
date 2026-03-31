@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spicy Bites - College Mess</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff3e6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #b22222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 60%;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0 15px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background-color: #b22222;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #8b1a1a;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #b22222;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Spicy Bites</h1>
+    <p>Official College Mess Registration Portal</p>
+</header>
+
+<div class="container">
+    <h2>Meal Plan Registration Form</h2>
+
+    <form action="https://formsubmit.co/shinyinfantglad@gmail.com" method="POST">
+        
+        <!-- Hidden Settings -->
+        <input type="hidden" name="_subject" value="New Meal Plan Registration - Spicy Bites">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+
+        <label>Student Name:</label>
+        <input type="text" name="Student Name" required>
+
+        <label>College Name:</label>
+        <input type="text" name="College Name" required>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="Phone Number" required>
+
+        <label>Select Meal Plan:</label>
+        <select name="Meal Plan" required>
+            <option value="">-- Select Plan --</option>
+            <option>All Meals (Breakfast + Lunch + Dinner)</option>
+            <option>Lunch & Dinner</option>
+            <option>Only Lunch</option>
+            <option>Only Dinner</option>
+        </select>
+
+        <label>Additional Notes:</label>
+        <textarea name="Additional Notes"></textarea>
+
+        <button type="submit">Submit Registration</button>
+    </form>
+
+</div>
+
+<footer>
+    © 2026 Spicy Bites | Managed by Administration Team
+</footer>
+
+</body>
+</html>
